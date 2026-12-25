@@ -1,0 +1,4 @@
+[
+  {"id": "demo-001", "scheduled_at": "2026-12-26T08:00:00+02:00", "text": "Python : une fonction permet de réutiliser une opération sans répéter son code."},
+  {"id": "demo-002", "scheduled_at": "2026-12-27T08:00:00+02:00", "text": "Git : un commit conserve une version identifiable du travail effectué."}
+]
