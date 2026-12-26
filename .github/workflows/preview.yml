@@ -5,11 +5,17 @@ on:
     - cron: '0 6 * * *'
 permissions:
   contents: read
+concurrency:
+  group: editorial-preview
+  cancel-in-progress: false
 jobs:
   preview:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -19,4 +25,5 @@ jobs:
         with:
           name: editorial-preview
           path: preview.json
+          if-no-files-found: error
           retention-days: 7
